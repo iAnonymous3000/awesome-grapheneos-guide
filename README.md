@@ -43,6 +43,7 @@ Ultimately, the choice of ROM depends on your specific needs and priorities. How
 ## Installing GrapheneOS
 
 - **Compatibility Check:** Ensure your Pixel device is compatible at [GrapheneOS FAQ](https://grapheneos.org/faq).
+- **Support Window:** Before buying, check how many years of updates the model has left. This [GrapheneOS supported devices table](https://secure-os.org/articles/grapheneos-supported-devices/) lists each supported Pixel with the minimum support date given in the GrapheneOS FAQ and flags carrier-locked variants.
 - **Backup Data:** Backup existing data before installation.
 - **Installation Methods:** Use the [Web Installer](https://grapheneos.org/install/web) for the easiest and most foolproof installation. The [CLI Installer](https://grapheneos.org/install/cli) is available for advanced users.
 
